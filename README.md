@@ -39,4 +39,4 @@ Olá! Me chamo Sthefano Pompeu, também conhecido como Teco, tenho 20 anos e est
 
 ### 📫 Contato
 
-[LinkedIn](www.linkedin.com/in/sthefano-mp-418602364) | [E-mail](mailto:sthefanomourapompeu@gmail.com)
+www.linkedin.com/in/sthefano-mp-418602364 | sthefanomourapompeu@gmail.com
